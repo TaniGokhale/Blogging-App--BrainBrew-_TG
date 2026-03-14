@@ -1,0 +1,16 @@
+.form{
+ width:300px;
+ margin:100px auto;
+ display:flex;
+ flex-direction:column;
+ gap:15px;
+}
+.form input{
+ padding:10px;
+}
+.form button{
+ padding:10px;
+ background:black;
+ color:white;
+ border:none;
+}

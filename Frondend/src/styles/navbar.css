@@ -1,0 +1,38 @@
+ .nav{
+ display:flex;
+ justify-content:space-between;
+ padding:15px 30px;
+ background:#111;
+ color:#fff;
+  height: 35px;
+  align-items: center;
+}
+.nav a{
+ margin-left:20px;
+ color:white;
+ text-decoration:none;
+}
+
+.leftnav{
+  display: flex;
+  gap: 20px;
+align-items: center;
+}
+
+.navbar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:18px 30px;
+ background:#0f172a;
+ color:white;
+
+}
+
+.logo{
+ font-size:24px;
+ font-weight:700;
+ background:linear-gradient(135deg,#ff7a00,#ffb347);
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
